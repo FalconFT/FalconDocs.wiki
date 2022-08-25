@@ -17,7 +17,7 @@ This file contains the JSON representation of the FALCON configuration and can b
 
 ![image](https://user-images.githubusercontent.com/6582934/186697999-3d327787-0735-4763-8a4a-c6b56ecc342e.png)
 
-### Configuration options:
+### Configuration options
 
 + Server Name: Name or IP of the server you want to connect
 + Connection Timeout: Define the number of seconds of timeout for connecting to the server (should be short <10).
