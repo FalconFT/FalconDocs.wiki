@@ -1,11 +1,8 @@
 # SQL SERVER
 
-To add a SQL SERVER user to 'FALCON' you must:
+#### Small guide for adding a SQL SERVER user to 'FALCON'
 
 Open SQL Server Management Studio and connect to the server
-
-> **Note**
-> Check our [public documentation](https://github.com/FalconFT/FalconDocs/wiki)
 
 Once connected, go to Security/Logins and create a new login using 'SQL Server authentication'.
 
@@ -15,6 +12,26 @@ Also, remember to uncheck Enforce password policy in order to avoid complex pass
 
 ![image](https://user-images.githubusercontent.com/6582934/186689393-52a168c4-c88a-40c5-bf25-ab27442610b7.png)
 
-Go to second tab 'Server Roles' and check sysadmin role
+Then, go to second tab 'Server Roles' and check sysadmin role
 ![image](https://user-images.githubusercontent.com/6582934/186690673-c9300d78-9b2e-4251-8004-947c387f830e.png)
+
+Login should be created successfully.
+
+Now, open 'FALCON' as an admin user and create an employee that matches the previous login.
+
+In 'FALCON' go to ADMINISTRATION/Employees to open the employees list. Then, click 'new'.
+
+Fill the 'Name' with the full name of the employee and 'User Login' with the name of the SQL Login previously created.
+
+Then assign the employee to a company, department and job if needed.
+![image](https://user-images.githubusercontent.com/6582934/186692573-4a2b04ec-94a9-4268-9c14-8f6a76917c15.png)
+
+> Note: Remember the new employee ID for later ;)
+
+And that's all.
+Remember to change 'FALCON' configuration to set this employee as the default 'FALCON' employee in the user's computer.
+
+You can see how to edit the default configuration here.
+
+
 
