@@ -6,9 +6,9 @@ Open SQL Server Management Studio and connect to the server
 
 Once connected, go to Security/Logins and create a new login using 'SQL Server authentication'.
 
-* Login name: user_name (without spaces)
+* Login name: user_name (**without spaces**)
 * Password: The user's password
-* Also, remember to uncheck Enforce password policy in order to avoid complex password policy or expiration issues.
+* Also, **remember to uncheck** 'Enforce password policy' in order to avoid complex password policy or expiration issues.
 
 ![image](https://user-images.githubusercontent.com/6582934/186689393-52a168c4-c88a-40c5-bf25-ab27442610b7.png)
 
@@ -28,7 +28,7 @@ Fill the 'Name' with the full name of the employee and 'User Login' with the nam
 Then assign the employee to a company, department and job if needed.
 ![image](https://user-images.githubusercontent.com/6582934/186692573-4a2b04ec-94a9-4268-9c14-8f6a76917c15.png)
 
-> Note: Remember the new employee ID for later ;)
+> Note: Remember the new employee ID for later configuring 'FALCON';)
 
 And that's all.
 Remember to change 'FALCON' configuration to set this employee as the default 'FALCON' employee in the user's computer.
