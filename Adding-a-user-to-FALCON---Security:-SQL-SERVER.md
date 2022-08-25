@@ -15,3 +15,6 @@ Also, remember to uncheck Enforce password policy in order to avoid complex pass
 
 ![image](https://user-images.githubusercontent.com/6582934/186689393-52a168c4-c88a-40c5-bf25-ab27442610b7.png)
 
+Go to second tab 'Server Roles' and check sysadmin role
+![image](https://user-images.githubusercontent.com/6582934/186690673-c9300d78-9b2e-4251-8004-947c387f830e.png)
+
