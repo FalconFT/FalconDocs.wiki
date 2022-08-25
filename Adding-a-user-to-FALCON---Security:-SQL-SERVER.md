@@ -35,7 +35,7 @@ Then assign the employee to a company, department and job if needed.
 And that's all.
 Remember to change 'FALCON' configuration to set this employee as the default 'FALCON' employee in the user's computer.
 
-You can see how to edit the default configuration here.
+You can see [how to change the default configuration here](Change-FALCON-server-and-security-configuration).
 
 
 
