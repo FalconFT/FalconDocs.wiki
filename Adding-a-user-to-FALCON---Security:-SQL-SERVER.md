@@ -2,7 +2,9 @@
 
 ### On SQL SERVER
 
-Open SQL Server Management Studio and connect to the server
+Open SQL Server Management Studio and connect to the server.
+
+> Note: Every server should have a system user named: debugger/debugger (for admin pourposes). You can use this user to connect to the server.
 
 Once connected, go to Security/Logins and create a new login using 'SQL Server authentication'.
 
