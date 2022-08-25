@@ -1,6 +1,6 @@
-### Small guide for adding a SQL SERVER user to 'FALCON'
+## Small guide for adding a SQL SERVER user to 'FALCON'
 
-## SQL SERVER
+### SQL SERVER
 
 Open SQL Server Management Studio and connect to the server
 
@@ -17,7 +17,7 @@ Then, go to second tab 'Server Roles' and check sysadmin role
 
 Login should be created successfully.
 
-## FALCON
+### FALCON
 
 Now, open 'FALCON' as an admin user and create an employee that matches the previous login.
 
