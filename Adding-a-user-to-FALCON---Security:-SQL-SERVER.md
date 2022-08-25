@@ -1,4 +1,4 @@
-## Small guide for adding a SQL SERVER user to 'FALCON'
+### Small guide for adding a SQL SERVER user to 'FALCON'
 
 ## SQL SERVER
 
