@@ -17,8 +17,6 @@ This file contains the JSON representation of the FALCON configuration and can b
 
 ![image](https://user-images.githubusercontent.com/6582934/186697999-3d327787-0735-4763-8a4a-c6b56ecc342e.png)
 
-> Tip: It's useful to know you can save and load different configurations using 'export' and 'import' buttons.
-
 ### Configuration options
 
 + Server Name: Name or IP of the server you want to connect
@@ -35,5 +33,7 @@ This file contains the JSON representation of the FALCON configuration and can b
 > Note: As you type the server's name or IP a server icon should be show if the server can be reached, or not.
 
 ![image](https://user-images.githubusercontent.com/6582934/186698232-ab1b1e04-d25c-48a1-bc87-0def9efee4ab.png)
+
+> Tip: It's useful to know you can save and load different configurations using 'export' and 'import' buttons.
 
 You can also edit the file manually but please, we highly recommend making a copy before 🙏 
