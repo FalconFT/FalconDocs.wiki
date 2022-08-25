@@ -14,6 +14,7 @@ This file is located in the user's computer under the user profile settings, and
 C:\Users(user_profile)\AppData\Roaming\FalconFT\Falcon
 
 This file contains the JSON representation of the FALCON configuration and can be edited inside the application's main menu (FALCON)
+
 ![image](https://user-images.githubusercontent.com/6582934/186697999-3d327787-0735-4763-8a4a-c6b56ecc342e.png)
 
 ### Configuration options:
