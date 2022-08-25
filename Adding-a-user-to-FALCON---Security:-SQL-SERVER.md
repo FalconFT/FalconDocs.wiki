@@ -5,7 +5,7 @@ To add a SQL SERVER user to 'FALCON' you must:
 Open SQL Server Management Studio and connect to the server
 
 > **Note**
-> Every server should have created a debugger/debugger user for debugging pourposes. You can use this user to connect to the server.
+> Check our [public documentation](https://github.com/FalconFT/FalconDocs/wiki)
 
 Once connected, go to Security/Logins and create a new login using 'SQL Server authentication'.
 
