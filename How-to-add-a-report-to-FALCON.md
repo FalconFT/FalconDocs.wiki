@@ -30,7 +30,7 @@ And returns some data in a tabular format:
 
 Once created (and tested) the database objects, we have to create one or more classes with the same structure of the data returned by the database object. Class properties must match column names, because Dapper (the micro ORM we're using) shines mapping data to classes :D
 
-These classes must been created under the Persistence folder, in the Falcon Solution. There're several projects here, and 90% of times we're going to use Falcon.Model.DTO project (for client custom objects we'll use other projects).
+These classes must been created under the Persistence folder, in the Falcon Solution. There're several projects here, and 99% of times we're going to use Falcon.Model.DTO project (for client custom objects we'll use other projects).
 
 ![SolutionExplorerModelDTOProject](https://github.com/FalconFT/FalconDocs/assets/6582934/4bd2a813-c5a2-4dc2-8509-af900f71ccb8)
 
@@ -64,7 +64,7 @@ public class PortfolioStructureReportDTO : PortfolioBaseHeaderReportDTO
 
 Following with the previous sample (Portfolio Structure) the first thing we notice is this class have to inherit from PortfolioBaseHeaderReportDTO class, which contains header information (this is shared across all portfolio reports, like portfolio code or language info).
 
-Later in the repository, each column retrieved in the database object will be mapped automagically to a property of the DTO class in the repository. We will discuss more over this in the next parts of this post.
+Later in the repository, each column retrieved in the database object will be mapped 'automagically' to a property of the DTO class in the repository. We will discuss more over this in the next parts of this post.
 
 ### Advanced reports
 
