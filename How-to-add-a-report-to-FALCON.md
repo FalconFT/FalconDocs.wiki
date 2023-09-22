@@ -2,7 +2,7 @@
 
 First we must create objects in the database server for retrieving data from the FALCON database. These SQL objects can be Stored Procedures (SP) or tabled valued functions (TVF). Accessing database tables or views it's not recommended.
 
-The database object would receive some parameters from the FALCON app, like one or more dates (value date or start and end date) or a  boolean indicating if user has selected operation or value date, or an integer with the user level (typically 1 or 3). This parameters are usually different for each report.
+The database object would receive some parameters from the FALCON app, like one or more dates (value date or start and end date) or a  boolean indicating if user has selected operation or value date, or an integer with the user level (typically 1 or 3). This parameters are sligthly different for each report.
 
 In most cases will also receive a table type parameter with the list of selected IDS from the application. This parameter is a list of a custom TYPE system.IDS_LIST_TYPE which contains Ids and types (portfolio = 3, asset = 5, etc.)
 
@@ -28,7 +28,7 @@ And returns some data in a tabular format:
 
 ## 2) Create Data Transfer Objects (DTO)
 
-Once created (and tested) the database objects, we have to create one or more classes with the same structure of the data returned by the database object. Class properties must match column names, because Dapper (the micro ORM we're using) shines mapping data to classes.
+Once created (and tested) the database objects, we have to create one or more classes with the same structure of the data returned by the database object. Class properties must match column names, because Dapper (the micro ORM we're using) shines mapping data to classes :D
 
 These classes must been created under the Persistence folder, in the Falcon Solution. There're several projects here, and 90% of times we're going to use Falcon.Model.DTO project (for client custom objects we'll use other projects).
 
