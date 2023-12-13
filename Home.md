@@ -12,5 +12,7 @@ Or how-to-fix technical issues:
 
 We hope this helps you 😉 
 
-![Wikipedia-logo-v2 svg](https://github.com/FalconFT/FalconDocs/assets/6582934/0d73c21f-16ea-4f07-bbd5-30d1c1cf6df3)
+![Wikipedia-logo1](https://github.com/FalconFT/FalconDocs/assets/6582934/bcee4c10-802d-4f7e-8b3c-df312b8b57df)
+
+
 
