@@ -1,4 +1,4 @@
-Sometimes a new version of a NuGet package broke something, and could be necessary fixing a version that it just works.
+Sometimes a new version of a NuGet package broke something, and could be necessary locking a version that it just works.
 It happened to me today with SSH.NET (used to connect to some SFTP providers). 
 After upgrading from 2020.0.2 to 2023.0.0 version, connections using SSH private key authentication (KBL) just stopped working.
 
