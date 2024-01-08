@@ -8,6 +8,12 @@ However, current version works fine :S
 To avoid accidental upgrades using command 'Update-Package' this version must be locked in project file.
 Use brackets in the version name for locking this version.
 
-> \<PackageReference Include="SSH.NET" Version="[2020.0.2]"/>
+In NET Core project:
+
+> \<PackageReference Include="SSH.NET" **Version="[2020.0.2]**"/>
+
+In old NET Framework project:
+
+> \<package id="SSH.NET" version="2020.0.2" **allowedVersions="[2020.0.2]"** targetFramework="net472" />
 
 Happy codding,
