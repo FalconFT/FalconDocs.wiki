@@ -13,3 +13,14 @@ Shortcut Example:
 Console applications (server programs) also supports --help for showing a list of parameters.
 
 ![image](https://github.com/FalconFT/FalconDocs/assets/6582934/40e6a49c-3aaa-499c-b9ef-8f645283219f)
+
+Real Examples:
+
+//ELSUPER SQL
+--server elsuper --integratedsecurity false --user debugger --password debugger --connecttimeout 3
+
+//LOKI SQL
+--server loki --integratedsecurity false --user debugger --password debugger --connecttimeout 3
+
+//PERIKLES
+--server 192.168.12.201 --integratedsecurity false --user debugger --password debugger --employeeid 86 --authentication 2 --validate true
