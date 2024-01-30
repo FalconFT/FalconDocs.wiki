@@ -12,6 +12,32 @@ Shortcut Example:
 
 Console applications (server programs) also supports --help for showing a list of parameters.
 
+  -c, --connectionid          Set Connection id to execute
+
+  -s, --server                Set databases server name (or IP)
+
+  -l, --log                   Set output to log file (true|false)
+
+  -v, --validate              Set validation required or login automatically on login (true|false)
+
+  -a, --authentication        Set authentication provider (0=Integrated|2=SQL)
+
+  -e, --employeeid            Set employee id to impersonate
+
+  -i, --integratedsecurity    Set integrated security for SQL Server (true|false)
+
+  -u, --user                  Set user name when using SQL authentication
+
+  -p, --password              Set password when using SQL authentication
+
+  --connecttimeout            Set SQL Server Connect Timeout (Opening connection)
+
+  --commandtimeout            Set SQL Server Command Timeout (Executing SQL)
+
+  --help                      Display this help screen.
+
+  --version                   Display version information.
+
 ![image](https://github.com/FalconFT/FalconDocs/assets/6582934/40e6a49c-3aaa-499c-b9ef-8f645283219f)
 
 Real Examples:
