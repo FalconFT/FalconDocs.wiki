@@ -4,16 +4,21 @@ This is common used to change the server and connection string options via comma
 
 Example:
 
-`--server elsuper --integratedsecurity false --user debugger --password debugger --connecttimeout 3`
+```
+--server elsuper --integratedsecurity false --user debugger --password debugger --connecttimeout 3
+```
 
 Shortcut Example:
 
-`C:\FalconApp\Falcon.Client\bin\Debug\Falcon.exe --server elsuper`
+```
+C:\FalconApp\Falcon.Client\bin\Debug\Falcon.exe --server elsuper
+```
 
 Console applications (server programs) also supports --help for showing a list of parameters.
 
 ![image](https://github.com/FalconFT/FalconDocs/assets/6582934/40e6a49c-3aaa-499c-b9ef-8f645283219f)
 
+```
   -c, --connectionid          Set Connection id to execute
 
   -s, --server                Set databases server name (or IP)
@@ -39,14 +44,21 @@ Console applications (server programs) also supports --help for showing a list o
   --help                      Display this help screen.
 
   --version                   Display version information.
+```
 
 Real Examples:
 
 //ELSUPER SQL
+```
 --server elsuper --integratedsecurity false --user debugger --password debugger --connecttimeout 3
+```
 
 //LOKI SQL
+```
 --server loki --integratedsecurity false --user debugger --password debugger --connecttimeout 3
+```
 
 //PERIKLES
+```
 --server 192.168.12.201 --integratedsecurity false --user debugger --password debugger --employeeid 86 --authentication 2 --validate true
+```
