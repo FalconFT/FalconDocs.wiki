@@ -18,16 +18,18 @@ FILESTREAM is corrupted for unknown reasons. This means all data in tables is st
 
 Execute this script and cross your fingers ;)
 
-`SELECT DB_NAME(database_id) AS DatabaseName, non_transacted_access_desc`
-`FROM sys.database_filestream_options;`
-  
-`EXEC sp_configure 'filestream_access_level', 2;`
-`RECONFIGURE;`
+'''
+SELECT DB_NAME(database_id) AS DatabaseName, non_transacted_access_desc
+FROM sys.database_filestream_options;
  
-`USE master;`
-`GO`
-`ALTER DATABASE FALCON SET SINGLE_USER WITH ROLLBACK IMMEDIATE;`
-`GO`
-`DBCC CHECKDB('FALCON', REPAIR_ALLOW_DATA_LOSS);`
-`GO`
-`ALTER DATABASE FALCON SET MULTI_USER;`
+EXEC sp_configure 'filestream_access_level', 2;
+RECONFIGURE;
+ 
+USE master;
+GO
+ALTER DATABASE FALCON SET SINGLE_USER WITH ROLLBACK IMMEDIATE;
+GO
+DBCC CHECKDB('FALCON', REPAIR_ALLOW_DATA_LOSS);
+GO
+ALTER DATABASE FALCON SET MULTI_USER;
+'''
