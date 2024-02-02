@@ -18,7 +18,7 @@ FILESTREAM is corrupted for unknown reasons. This means all data in tables is st
 
 Execute this script and cross your fingers ;)
 
-'''
+```
 SELECT DB_NAME(database_id) AS DatabaseName, non_transacted_access_desc
 FROM sys.database_filestream_options;
  
@@ -32,4 +32,4 @@ GO
 DBCC CHECKDB('FALCON', REPAIR_ALLOW_DATA_LOSS);
 GO
 ALTER DATABASE FALCON SET MULTI_USER;
-'''
+```
