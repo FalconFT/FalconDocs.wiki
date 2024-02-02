@@ -1,11 +1,33 @@
-## Cause
+## Cause 1
 
 After restarting SQL Server services, FILESTREAM stops working (no access).
 
 This may be caused because Database is in single user mode due the daily process failed
 
-## Solution
+## Solution 2
 
 Execute this script from SQL Server Management Studio
 
 `ALTER DATABASE Falcon SET MULTI_USER`
+
+## Cause 2
+
+FILESTREAM is corrupted for unknown reasons. This means all data in tables is still ok, but SQL Server is unable to mount UNC path to access files and folders. It's also impossible to access from SQL Server Management Studio (Database / Tables / FileTables / Explore FileTable Directory)
+
+## Solution 2
+
+Execute this script and cross your fingers ;)
+
+`SELECT DB_NAME(database_id) AS DatabaseName, non_transacted_access_desc`
+`FROM sys.database_filestream_options;`
+  
+`EXEC sp_configure 'filestream_access_level', 2;`
+`RECONFIGURE;`
+ 
+`USE master;`
+`GO`
+`ALTER DATABASE FALCON SET SINGLE_USER WITH ROLLBACK IMMEDIATE;`
+`GO`
+`DBCC CHECKDB('FALCON', REPAIR_ALLOW_DATA_LOSS);`
+`GO`
+`ALTER DATABASE FALCON SET MULTI_USER;`
