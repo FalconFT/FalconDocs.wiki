@@ -8,7 +8,9 @@ This may be caused because Database is in single user mode due the daily process
 
 Execute this script from SQL Server Management Studio
 
-`ALTER DATABASE Falcon SET MULTI_USER`
+```
+ALTER DATABASE Falcon SET MULTI_USER
+```
 
 ## Cause 2
 
