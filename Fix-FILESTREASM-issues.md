@@ -14,7 +14,7 @@ ALTER DATABASE Falcon SET MULTI_USER
 
 ## Cause 2
 
-FILESTREAM is corrupted for unknown reasons. This means all data in tables is still ok, but SQL Server is unable to mount UNC path to access files and folders. It's also impossible to access from SQL Server Management Studio (Database / Tables / FileTables / Explore FileTable Directory)
+FILESTREAM may be corrupted for unknown reasons. This means all data in tables is still ok, but SQL Server is unable to mount UNC path to access files and folders. It's also impossible to access from SQL Server Management Studio (Database / Tables / FileTables / Explore FileTable Directory)
 
 ### Solution 2
 
