@@ -35,7 +35,7 @@ USE master;
 GO
 ALTER DATABASE FALCON SET SINGLE_USER WITH ROLLBACK IMMEDIATE;
 GO
--- OPTIONAL (uncomment only if Filestream is corrupted)
+-- OPTIONAL (uncomment next line only if Filestream is corrupted)
 -- DBCC CHECKDB('FALCON', REPAIR_ALLOW_DATA_LOSS);
 GO
 ALTER DATABASE FALCON SET MULTI_USER;
