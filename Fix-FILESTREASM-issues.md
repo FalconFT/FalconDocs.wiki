@@ -19,7 +19,9 @@ FILESTREAM is corrupted for unknown reasons. This means all data in tables is st
 ### Solution 2
 
 1 - Stop SQL Server service
+
 2 - **WAIT 30 to 60 seconds for unmounting UNC resource**
+
 3 - Execute this script and cross your fingers ;)
 
 ```
