@@ -24,7 +24,7 @@ FILESTREAM may be corrupted for unknown reasons. This means all data in tables i
 
 3 - Execute this script and cross your fingers ;)
 
-```
+```tsql
 SELECT DB_NAME(database_id) AS DatabaseName, non_transacted_access_desc
 FROM sys.database_filestream_options;
  
