@@ -15,14 +15,11 @@ Now it's located in the properties of Falcon.Client project
 
 ## Clients command line arguments
 
-`//ELSUPER SQL`
-`--server elsuper --integratedsecurity false --user debugger --password debugger --connecttimeout 3`
-
-`//LOKI SQL`
+//FIMARGE
 
 `--server loki --integratedsecurity false --user debugger --password debugger --connecttimeout 3`
 
-`//AXIAL`
+//AXIAL
 
 `--server 192.168.12.201 --integratedsecurity false --user debugger --password debugger --employeeid 86 --authentication 2 --validate false`
 
