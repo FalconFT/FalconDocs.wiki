@@ -2,7 +2,8 @@
 
 In order to debug Falcon when connecting to a client VPN, we've to set some command line parameters.
 
-> Before, we've to open a VPN connection to the client.
+> [!WARNING] 
+Before, we've to open a VPN connection to the client.
 
 After .NET migration, the location of these debug parameters have changed.
 
