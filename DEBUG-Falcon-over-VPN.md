@@ -16,26 +16,25 @@ Now it's located in the properties of Falcon.Client project
 ## Clients command line arguments
 
 //FIMARGE
-
 `--server loki --integratedsecurity false --user debugger --password debugger --connecttimeout 3`
 
 //AXIAL
 
 `--server 192.168.12.201 --integratedsecurity false --user debugger --password debugger --employeeid 86 --authentication 2 --validate false`
 
-`//AGISA`
+//AGISA
 
 `--server 192.168.0.11 --integratedsecurity false --user debugger --password debugger --employeeid 88 --authentication 2 --validate false`
 
-`// MERIDEN`
+// MERIDEN
 
 `--server 192.168.20.215 --integratedsecurity false --user debugger --password debugger --employeeid 88 --authentication 2 --validate false`
 
-`//THE ADVISERS`
+//THE ADVISERS
 
 `--server 10.10.10.23 --integratedsecurity false --user debugger --password debugger --employeeid 86 --authentication 2 --validate false`
 
-`//ANDBANK`
+//ANDBANK
 
 `--server 192.168.21.2 --integratedsecurity false --user debugger --password debugger --employeeid 86 --authentication 2 --validate false`
 
