@@ -9,10 +9,10 @@ After .NET migration, the location of these debug parameters have changed.
 
 Now it's located in the properties of Falcon.Client project 
 
-1 - In the solution explorer, locate Falcon.Client, then Right menu -> Properties
-2 - Locate (or find) debug section
-3 - Under General, click on link 'Open debug launch profiles UI'
-4 - Set command line arguments from the clients bottom list
+1. In the solution explorer, locate Falcon.Client, then Right menu -> Properties
+2. Locate (or find) debug section
+3. Under General, click on link 'Open debug launch profiles UI'
+4. Set command line arguments from the clients bottom list
 
 ## Clients command line arguments
 
