@@ -18,6 +18,7 @@ In Visual Studio, in the solution explorer, go to 'Falcon.Client' project (under
 Set the new version number (usually only the last part of version)
 
 `[assembly: AssemblyVersion("2024.03.01.**01**")]`
+
 `[assembly: AssemblyFileVersion("2024.03.01.**01**")]`
 
 Save the file and compile the solution (Ctrl + Shift + B).
@@ -31,4 +32,6 @@ The project is configured for optimizing code using Release configuration, so th
 
 Once the project is published, we can close the publish window and proceed to the Publisher utility to upload the published version to the azure container as usual.
 
+## Publish new app version (MAJOR)
 
+(under development)
