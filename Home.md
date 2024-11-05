@@ -2,6 +2,10 @@ Welcome to the Falcon wiki! 😄
 
 Here you can learn some FALCON tips:
 
+[[Publish a new version of Falcon Application]]
+
+[[Publish a new version of Eagle Application]]
+
 [how to change FALCON's configuration](Change-FALCON-server-and-security-configuration)
 
 [how to add SQL Server users to FALCON](https://github.com/FalconFT/FalconDocs/wiki/Adding-a-user-to-FALCON---Security:-SQL-SERVER).
