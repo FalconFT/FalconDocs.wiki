@@ -14,6 +14,9 @@ In the first case (module), we'll upload the file to the 'modules' container.
 
 `SyncNetCore.exe`
 
+> [!NOTE]
+this list can vary in the future, adding new modules or removing old ones
+
 > [!TIP]
 All files in this container will be downloaded by Falcon application on start.
 
