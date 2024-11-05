@@ -16,5 +16,4 @@ In order to publish a single file to Azure, in Publisher application we've to:
 
 ![image](https://github.com/user-attachments/assets/ab4c93a3-21f5-4955-9683-18e0d81a5565)
 
-Sometimes, additional file can be uploaded.
-
+Sometimes, additional file can be uploaded automatically (dlls or json files).
