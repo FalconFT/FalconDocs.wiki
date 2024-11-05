@@ -1,10 +1,10 @@
 ### Publish new version of a single file
 
-Sometimes we need to update a single file directly to a container (new or updated Falcon module, or side application like Eagle).
+Sometimes we'll need to update a single file directly to a container (new or updated Falcon module, or side applications like Eagle).
 
-In the first case (module), we will upload the file to the 'modules' container.
+In the first case (module), we'll upload the file to the 'modules' container.
 
-In the second, we will upload the file to a specific container (for example Eagle application has a container named 'eagle').
+In the second, we'll upload the file to a specific container (for example Eagle application has a container named 'eagle').
 
 But in both cases, the process is exactly the same but changing the container.
 
