@@ -15,11 +15,11 @@ In Visual Studio, in the solution explorer, go to 'Falcon.Client' project (under
 
 ![image](https://github.com/user-attachments/assets/f895aa54-60ab-41b6-bec4-04444711de44)
 
-Set the new version number (usually only the last part of version)
+Set the new version number (only the revision, which is the last part of version)
 
-`[assembly: AssemblyVersion("2024.03.01.**01**")]`
+`[assembly: AssemblyVersion("2024.03.01.99")]`
 
-`[assembly: AssemblyFileVersion("2024.03.01.**01**")]`
+`[assembly: AssemblyFileVersion("2024.03.01.99")]`
 
 Save the file and compile the solution (Ctrl + Shift + B).
 
