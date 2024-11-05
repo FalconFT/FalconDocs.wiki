@@ -11,7 +11,7 @@ But in both cases, the process is exactly the same but changing the container.
 In order to publish a single file to Azure, in Publisher application we've to:
 
 1. Select 'Publish single file' option.
-2. Select the destination container (eagle) from the list, then click 'Upload' button.
+2. Select the destination container (eagle or modules) from the list, then click 'Upload' button.
 3. Pick the file to upload (the previous published single file).
 
 ![image](https://github.com/user-attachments/assets/ab4c93a3-21f5-4955-9683-18e0d81a5565)
