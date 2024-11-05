@@ -12,6 +12,8 @@ Here you can learn some FALCON tips:
 
 Or how-to-fix technical issues:
 
+[[DEBUG Falcon over VPN]]
+
 [Fix FILESTREAM issues](https://github.com/FalconFT/FalconDocs/wiki/Fix-FILESTREASM-issues)
 
 We hope this helps you 😉 
