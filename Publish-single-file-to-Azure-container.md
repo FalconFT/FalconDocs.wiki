@@ -1,10 +1,10 @@
-### Publish new version of a single file
+## Publish new version of a single file
 
 Sometimes we'll need to update a single file directly to a container (new or updated Falcon module, or side applications like Eagle).
 
 In the first case (module), we'll upload the file to the 'modules' container.
 
-Modules list
+### Modules list
 
 Falcon.Diagnostic.Tools.exe
 FalconDataBridge.exe
@@ -17,6 +17,8 @@ All files in this container will be downloaded by Falcon application on start.
 In the second, we'll upload the file to a specific container (for example Eagle application has a container named 'eagle').
 
 But in both cases, the process is exactly the same but changing the container.
+
+### How to publish a single file
 
 In order to publish a single file to Azure, in Publisher application we've to:
 
