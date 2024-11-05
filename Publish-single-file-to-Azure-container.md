@@ -4,6 +4,9 @@ Sometimes we'll need to update a single file directly to a container (new or upd
 
 In the first case (module), we'll upload the file to the 'modules' container.
 
+> [!NOTE]
+Take into account that this list can vary in the future, adding new modules or removing old ones.
+
 ### Modules list
 
 `Falcon.Diagnostic.Tools.exe`
@@ -14,15 +17,12 @@ In the first case (module), we'll upload the file to the 'modules' container.
 
 `SyncNetCore.exe`
 
-> [!NOTE]
-this list can vary in the future, adding new modules or removing old ones
-
 > [!TIP]
 All files in this container will be downloaded by Falcon application on start.
 
-In the second, we'll upload the file to a specific container (for example Eagle application has a container named 'eagle').
+### Side applications
 
-But in both cases, the process is exactly the same but changing the container.
+In the second case, we'll upload the file to a specific container (for example, Eagle application has his own container named 'eagle').
 
 ### How to publish a single file
 
