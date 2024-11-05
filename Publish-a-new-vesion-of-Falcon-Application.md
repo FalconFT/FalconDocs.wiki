@@ -1,5 +1,6 @@
 ## Publish new app version (MINOR)
 
+> [!WARNING] 
 After migrating to NET 8 and leaving the classic framework behind, the way of publishing new versions has changed.
 
 We'll continue using the Publisher utility, but before we've to:
