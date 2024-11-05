@@ -11,7 +11,7 @@ FalconDataBridge.exe
 FalconSync.exe
 SyncNetCore.exe
 
-> Info
+> [!TIP]
 All files in this container will be downloaded by Falcon application on start.
 
 In the second, we'll upload the file to a specific container (for example Eagle application has a container named 'eagle').
