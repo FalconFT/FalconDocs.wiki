@@ -1,8 +1,8 @@
-## Publish new version of a single file
+## Publishing single file
 
 Sometimes we'll need to update a single file directly to a container (new or updated Falcon module, or side applications like Eagle).
 
-In the first case (module), we'll upload the file to the 'modules' container.
+When uploading a module, we'll upload the file to the 'modules' container.
 
 > [!NOTE]
 Take into account that this list can vary in the future, adding new modules or removing old ones.
@@ -22,7 +22,7 @@ All files in this container will be downloaded by Falcon application on start.
 
 ### Side applications
 
-In the second case, we'll upload the file to a specific container (for example, Eagle application has his own container named 'eagle').
+However, when uploading a side application like Eagle, we'll upload the file to a specific container (for example, Eagle application has his own container named 'eagle').
 
 ### How to publish a single file
 
