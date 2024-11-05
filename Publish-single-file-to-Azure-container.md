@@ -6,10 +6,13 @@ In the first case (module), we'll upload the file to the 'modules' container.
 
 ### Modules list
 
-Falcon.Diagnostic.Tools.exe
-FalconDataBridge.exe
-FalconSync.exe
-SyncNetCore.exe
+`Falcon.Diagnostic.Tools.exe`
+
+`FalconDataBridge.exe`
+
+`FalconSync.exe`
+
+`SyncNetCore.exe`
 
 > [!TIP]
 All files in this container will be downloaded by Falcon application on start.
