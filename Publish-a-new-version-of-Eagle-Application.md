@@ -14,7 +14,7 @@ The first 2 steps (version number and publish from Visual Studio) are practicall
 
 ### Publish a new version (release optimized code)
 
-When publishing from Visual Studio, a single executable file will be built, this is, a single file self-contained single file but only with related assemblies, not NET libraries itself. 
+When publishing from Visual Studio, a single executable file will be built, this is, a self-contained single file including related assemblies, but not NET libraries itself. 
 
 In order to publish to Azure, in Publisher application we've to:
 
