@@ -16,9 +16,6 @@ In order to publish to Azure, in Publisher application we've to:
 
 1. Select 'Publish single file' option.
 2. Select the destination container (eagle) from the list.
-3- Pick the file to upload (the previous published single file).
+3. Pick the file to upload (the previous published single file).
 
 ![image](https://github.com/user-attachments/assets/ab4c93a3-21f5-4955-9683-18e0d81a5565)
-
-
-
