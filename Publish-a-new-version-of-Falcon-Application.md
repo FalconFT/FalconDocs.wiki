@@ -33,6 +33,8 @@ The project is configured for optimizing code using Release configuration, so th
 
 Once the project is published, we can close the publish window and proceed to the Publisher utility to upload the published version to the azure container as usual.
 
+[[Publish new version using 'Publisher' internal tool]]
+
 ## Publish new app version (MAJOR)
 
 (under development)
