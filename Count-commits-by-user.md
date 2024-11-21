@@ -4,8 +4,11 @@ Just type:
 
 Example (from solution folder):
 
+`$ git shortlog -se --count  --since=2.year`
+
+Shows
+
 ```
-$ git shortlog -se --count  --since=2.year
 32  Albert Gonzalez <agonzalez@fimarge.com>
 42  Albert González <algora@andorra.ad>
 37  Fran Raya <fraya@fimarge.com>
