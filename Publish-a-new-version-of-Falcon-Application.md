@@ -1,16 +1,16 @@
 ## Publish new app version (MINOR)
 
-> [INFO] 
+> [!NOTE] 
 After migrating to NET 8 and leaving the classic framework behind, the way of publishing new versions has changed.
 
 We'll continue using the Publisher utility, but before we've to:
 
-1. Update the new version number in project
+1. Update the new version number of Falcon
 2. Publish a new version from Visual Studio (release optimized code)
 
 After that, we can now open the Publisher utility, select 'Publish application' as usual. This is, selecting the channel (preview, public or both) and start publishing. This will create a new container in Azure Storage with the version number automatically if not exists.
 
-### Setting the new version number in project
+### Setting the new version number in Falcon project
 
 In Visual Studio, in the solution explorer, go to main project 'Falcon.Client' project (under 01.UI\Client\Multitarget). 
 
@@ -79,7 +79,14 @@ END
 129 ICON "Icons\\FalconAppLogoBorderTransparent_Yellow.ico"
 ```
 
-Save the file and compile the solution (Ctrl + Shift + B).
+Steps to update Falcon version:
+
+1- Update the version number in 4 lines (FILEVERSION, PRODUCTVERSION, "FileVersion" and "ProductVersion")
+2- Save the file
+3- Recompile the resource to creating RES file from RC. Open terminal and type: rc App.cs
+4- Rebuild solution (not only build but full rebuild must be performed).
+
+![image](https://github.com/user-attachments/assets/a9b0c88c-e6c3-4be8-b804-cdacd6b9f1be)
 
 ### Publish a new version (release optimized code)
 
