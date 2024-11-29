@@ -1,6 +1,6 @@
 ## Publish new app version (MINOR)
 
-> [!WARNING] 
+> [!INFO] 
 After migrating to NET 8 and leaving the classic framework behind, the way of publishing new versions has changed.
 
 We'll continue using the Publisher utility, but before we've to:
@@ -23,9 +23,61 @@ In order to edit this file in Visual Studio -> right click and select 'Open With
 
 The resource file looks like:
 
-'''
-aa
-'''
+```cpp
+1 VERSIONINFO
+FILEVERSION             2024, 3, 1, 101
+PRODUCTVERSION          2024, 3, 1, 101
+BEGIN
+BLOCK "StringFileInfo"
+BEGIN
+BLOCK "040904b0"
+BEGIN
+VALUE "Comments", "FalconFT\0"
+VALUE "CompanyName", "Falcon Financial Technologies\0"
+VALUE "FileDescription", "Falcon Application\0"
+VALUE "FileVersion", "2024.03.01.101\0"
+VALUE "ProductVersion", "2024.03.01.101\0"
+VALUE "InternalName", "GAMORA\0"
+VALUE "LegalCopyright", "© 2024\0"
+VALUE "OriginalFilename", "Falcon.exe\0"
+VALUE "ProductName", "Falcon\0"
+END
+END
+BLOCK "VarFileInfo"
+BEGIN
+VALUE "Translation", 0x0409, 1200
+END
+END
+
+100 ICON "Resources\\FalconBlueTransparent.ico"
+101 ICON "Icons\\FalconAppLogoSolid_Blue.ico"
+102 ICON "Icons\\FalconAppLogoSolid_Cyan.ico"
+103 ICON "Icons\\FalconAppLogoSolid_Green.ico"
+104 ICON "Icons\\FalconAppLogoSolid_Lime.ico"
+105 ICON "Icons\\FalconAppLogoSolid_Orange.ico"
+106 ICON "Icons\\FalconAppLogoSolid_Red.ico"
+107 ICON "Icons\\FalconAppLogoSolid_Rose.ico"
+108 ICON "Icons\\FalconAppLogoSolid_Violet.ico"
+109 ICON "Icons\\FalconAppLogoSolid_Yellow.ico"
+111 ICON "Icons\\FalconAppLogoBorder_Blue.ico"
+112 ICON "Icons\\FalconAppLogoBorder_Cyan.ico"
+113 ICON "Icons\\FalconAppLogoBorder_Green.ico"
+114 ICON "Icons\\FalconAppLogoBorder_Lime.ico"
+115 ICON "Icons\\FalconAppLogoBorder_Orange.ico"
+116 ICON "Icons\\FalconAppLogoBorder_Red.ico"
+117 ICON "Icons\\FalconAppLogoBorder_Rose.ico"
+118 ICON "Icons\\FalconAppLogoBorder_Violet.ico"
+119 ICON "Icons\\FalconAppLogoBorder_Yellow.ico"
+121 ICON "Icons\\FalconAppLogoBorderTransparent_Blue.ico"
+122 ICON "Icons\\FalconAppLogoBorderTransparent_Cyan.ico"
+123 ICON "Icons\\FalconAppLogoBorderTransparent_Green.ico"
+124 ICON "Icons\\FalconAppLogoBorderTransparent_Lime.ico"
+125 ICON "Icons\\FalconAppLogoBorderTransparent_Orange.ico"
+126 ICON "Icons\\FalconAppLogoBorderTransparent_Red.ico"
+127 ICON "Icons\\FalconAppLogoBorderTransparent_Rose.ico"
+128 ICON "Icons\\FalconAppLogoBorderTransparent_Violet.ico"
+129 ICON "Icons\\FalconAppLogoBorderTransparent_Yellow.ico"
+```
 
 Save the file and compile the solution (Ctrl + Shift + B).
 
