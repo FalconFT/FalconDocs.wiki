@@ -89,7 +89,9 @@ Steps to update Falcon version:
 ![image](https://github.com/user-attachments/assets/a9b0c88c-e6c3-4be8-b804-cdacd6b9f1be)
 
 > [!NOTE] 
-In the project file, there's an entry <Win32Resource>App.res</Win32Resource> that uses the generated RES file when building the assembly.
+In the project file, there's an entry:
+`<Win32Resource>App.res</Win32Resource>`
+that uses the generated RES file when building the assembly.
 
 ### Publish a new version (release optimized code)
 
