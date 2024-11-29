@@ -81,10 +81,10 @@ END
 
 Steps to update Falcon version:
 
-1- Update the version number in 4 lines (FILEVERSION, PRODUCTVERSION, "FileVersion" and "ProductVersion")
-2- Save the file
-3- Recompile the resource to creating RES file from RC. Open terminal and type: rc App.cs
-4- Rebuild solution (not only build but full rebuild must be performed).
+1. Update the version number in 4 lines (FILEVERSION, PRODUCTVERSION, "FileVersion" and "ProductVersion")
+1. Save the file
+1. Recompile the resource to creating RES file from RC. Open terminal and type: rc App.cs
+1. Rebuild solution (not only build but full rebuild must be performed).
 
 ![image](https://github.com/user-attachments/assets/a9b0c88c-e6c3-4be8-b804-cdacd6b9f1be)
 
