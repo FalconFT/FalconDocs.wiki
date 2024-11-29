@@ -5,22 +5,27 @@ After migrating to NET 8 and leaving the classic framework behind, the way of pu
 
 We'll continue using the Publisher utility, but before we've to:
 
-1. Set the new version number in project
-2. Publish a new version (release optimized code)
+1. Update the new version number in project
+2. Publish a new version from Visual Studio (release optimized code)
 
-After that, we can now open the Publisher utility, select 'Publish application' as usual. Select the channel (preview, public or both) and start publishing. This will create a new container with the version number automatically if not exists.
+After that, we can now open the Publisher utility, select 'Publish application' as usual. This is, selecting the channel (preview, public or both) and start publishing. This will create a new container in Azure Storage with the version number automatically if not exists.
 
 ### Setting the new version number in project
 
-In Visual Studio, in the solution explorer, go to 'Falcon.Client' project (under 01.UI\Client\Multitarget). Then, open AssemblyInfo.cs file, located under Properties folder:
+In Visual Studio, in the solution explorer, go to main project 'Falcon.Client' project (under 01.UI\Client\Multitarget). 
 
-![image](https://github.com/user-attachments/assets/f895aa54-60ab-41b6-bec4-04444711de44)
+There is a resource file named App.cs in folder's folder (typical C++ resource file). This file contains the definition of the VERSION_INFO structure and all the ICON resources added to the generated assembly.
 
-Set the new version number (only the revision, which is the last part of version)
+> [!WARNING] 
+In order to edit this file in Visual Studio -> right click and select 'Open With' and then 'Source Code (Text) Editor' instead of double-click the file, because it launches the default Resource Editor.
 
-`[assembly: AssemblyVersion("2024.03.01.99")]`
+![image](https://github.com/user-attachments/assets/d8f70fb2-9eae-44c0-bd60-060b44b4da89)
 
-`[assembly: AssemblyFileVersion("2024.03.01.99")]`
+The resource file looks like:
+
+'''
+aa
+'''
 
 Save the file and compile the solution (Ctrl + Shift + B).
 
