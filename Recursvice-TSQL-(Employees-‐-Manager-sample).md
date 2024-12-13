@@ -24,6 +24,6 @@ WHERE cte.IsEnabled = 1
 ORDER BY cte.IsTheBoss DESC, cte.EmployeeName
 ```
 
-Returns a hierarchy with all the employees depending on the specified employee
+Returns a hierarchy with all the employees that depend on the specified employee
 
 ![image](https://github.com/user-attachments/assets/2b048c85-37eb-4323-9852-795a6a13c35a)
