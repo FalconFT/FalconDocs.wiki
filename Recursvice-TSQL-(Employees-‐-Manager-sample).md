@@ -1,5 +1,5 @@
 
-'''csharp
+```csharp
 DECLARE @EmployeeId INT = 19
 
 ;with cte as 
@@ -16,4 +16,4 @@ DECLARE @EmployeeId INT = 19
 
 SELECT * FROM cte 
 ORDER BY cte.EmployeeName
-'''
+```
