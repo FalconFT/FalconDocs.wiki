@@ -4,21 +4,22 @@ ManagerId can be NULL if the employee has no manager, and if not, it's the Emplo
 
 ![image](https://github.com/user-attachments/assets/7d377531-5e13-4717-b5f8-4cdff550eea7)
 
-```csharp
-DECLARE @EmployeeId INT = 19 --Employee 19 and all its descendants
+```SQL
+DECLARE @EmployeeId INT = 11 --Employee and all its descendants
 
 ;with cte as 
 (
     SELECT 
-		E.EmployeeId, E.EmployeeName, E.ManagerId
+		E.EmployeeId, E.EmployeeName, E.ManagerId, E.IsEnabled, 1 AS IsTheBoss
 		FROM hr.Employees E
 		WHERE E.EmployeeId = @EmployeeId
-    union all
-    select E.EmployeeId, E.EmployeeName, E.ManagerId
+    UNION all
+    SELECT E.EmployeeId, E.EmployeeName, E.ManagerId, E.IsEnabled, 0 AS IsTheBoss
 	FROM cte 
         inner join hr.Employees E on cte.EmployeeId = E.ManagerId
 )
 
 SELECT * FROM cte 
-ORDER BY cte.EmployeeName
+WHERE cte.IsEnabled = 1
+ORDER BY cte.IsTheBoss DESC, cte.EmployeeName
 ```
