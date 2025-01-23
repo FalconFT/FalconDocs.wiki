@@ -1,10 +1,14 @@
 Just type:
 
-`git shortlog -se --count  --since=<period>.<unit>`
+```
+git shortlog -se --count  --since=<period>.<unit>
+```
 
 Example (from solution folder):
 
-`$ git shortlog -se --count  --since=2.year`
+```
+$ git shortlog -se --count  --since=2.year
+```
 
 Shows
 
