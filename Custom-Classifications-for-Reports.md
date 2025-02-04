@@ -14,7 +14,7 @@ FROM [Falcon].[list].[ListItemNames]`
 WHERE [ListNameId] = 39`
 ```
 
-> [!INFO]
+> [!NOTE]
 The new items created will have an ID greater than 1,000,000.
 
 ![image](https://github.com/user-attachments/assets/c2a0a7c5-44f1-48ce-841c-eab5cb9062a9)
