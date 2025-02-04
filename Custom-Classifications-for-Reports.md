@@ -1,4 +1,4 @@
-## Custom Asset Classifications for Reports in Falcon
+## Custom Asset Classifications for Reports Overview
 
 When creating <strong>custom classifications</strong> for reports such as <strong>Portfolio Composition, Performance Attribution</strong>, etc., Falcon allows us to extend the **system custom list 39 (Asset Portfolios Classification)**. 
 This classification corresponds to the table **[list].[ListItemNames]**:
@@ -14,21 +14,16 @@ FROM [Falcon].[list].[ListItemNames]`
 WHERE [ListNameId] = 39`
 ```
 
-> [!NOTE]
-The new items created will have an ID greater than 1,000,000.
-
 ![image](https://github.com/user-attachments/assets/c2a0a7c5-44f1-48ce-841c-eab5cb9062a9)
 
-> [!WARNING]
+> [!NOTE]
 The new items created will have an ID greater than 1,000,000.
-
-### System Classification Overview
 
 ### Steps for Classification and Translation
 
 To ensure correct classification and avoid issues where new items appear as **#NT** (not translated) in reports, follow these steps:
 
-#### Classify New Items
+### Classify New Items
 Each newly created item must be classified with new ID and order position it within the report groups in the following tables:
 
 1. Create a record with a <strong>unique ID (Default Position)</strong> for each list item.
