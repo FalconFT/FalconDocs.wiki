@@ -1,6 +1,6 @@
 ## Custom Asset Classifications for Reports Overview
 
-When creating custom classifications for reports such as Portfolio Composition, Performance Attribution Falcon allows us to extend the **system custom list 39 (Asset Portfolios Classification)** with new classifications, and these can vary for each client.
+When creating custom classifications for reports such as Portfolio Composition, Performance Attribution Falcon allows us to extend the **system custom list 39 (Asset Portfolios Classification)** with new groups, and these groups can be customized for each client.
 
 This classification corresponds to the table **[list].[ListItemNames]**:
 
