@@ -18,7 +18,7 @@ WHERE [ListNameId] = 39` --Asset Portfolios Classification List
 ![image](https://github.com/user-attachments/assets/c2a0a7c5-44f1-48ce-841c-eab5cb9062a9)
 
 > [!NOTE]
-The new items created will have an ID greater than 1,000,000.
+The new items created will have an ID greater than 1.000.000 (custom items)
 
 ### Steps for Classification and Translation
 
