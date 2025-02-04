@@ -66,3 +66,46 @@ After classification, translations must be added to ensure they display correctl
 - Follow the correct order for classification and translation to maintain consistency in reports.
 
 By following these steps, Falcon's reporting system will properly recognize and display custom classifications. 🚀
+
+### Debug from source code
+
+If there is any item in a report that cannot be translated it can be debuged using Visual Studio.
+
+1. Go to project 'Falcon.Client.Analysis.Core' and open LocalizationServiceDatabase in folder Services.
+2. Search for the TranslateItem mothod
+
+```csharp
+private string TranslateItem(
+    string ReportTypeName, int ObjectId, string ObjectName, int languageId, string NOT_FOUND = "#NT")
+{
+    LocalizationServiceReportItemDTO item = null;
+    if (ReportTypeName == string.Empty)
+    {
+        item = ReportItems.FirstOrDefault(
+            p => p.ObjectId == ObjectId && p.ObjectName == ObjectName);
+    }
+    else
+    {
+        item = ReportItems.FirstOrDefault(
+            p => p.ReportTypeName == ReportTypeName && p.ObjectName == ObjectName);
+    }            
+    if (item == null)
+        return $"{NOT_FOUND}";
+    else
+    {
+        return languageId switch
+        {
+            1 => item.Lang1CustomValue ?? item.Lang1DefaultValue,
+            2 => item.Lang2CustomValue ?? item.Lang2DefaultValue,
+            3 => item.Lang3CustomValue ?? item.Lang3DefaultValue,
+            4 => item.Lang4CustomValue ?? item.Lang4DefaultValue,
+            _ => NOT_FOUND,
+        };
+    };
+}
+```
+
+3. Put a breakpoint in both NOT_FOUND
+4. Execute Falcon, show the report and wait for hitting the breakpoint
+
+Useful information will be provided in the method parameters 😃 
