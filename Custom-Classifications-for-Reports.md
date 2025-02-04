@@ -30,9 +30,15 @@ Each newly created item must be classified with new ID and order position it wit
 
 - [analysis].[MapAssetPortfolioClassificationToAssetReportIdGroup]
 
+![image](https://github.com/user-attachments/assets/12e4b173-e530-4a93-98fc-92225a890954)
+(new list items with new created unique IDs 25 and 26)
+
 2. Create a record specifying the order (Default Position) for each list item.
 
 - [analysis].[MapAssetPortfolioClassificationToAssetReportOrderGroup]
+
+![image](https://github.com/user-attachments/assets/4cc1bb73-9d81-4f7b-a887-3c197527e681)
+(new list items with custom order position 25 and 26)
 
 3. Provide Translations
 
