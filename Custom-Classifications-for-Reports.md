@@ -23,6 +23,10 @@ The new items created will have an ID greater than 1,000,000.
 
 To ensure correct classification and avoid issues where new items appear as **#NT** (not translated) in reports, follow these steps:
 
+![image](https://github.com/user-attachments/assets/b77aec0e-70ee-4830-afe1-b1b1e556089f)
+
+(example of new custom group misclassified or without transactions)
+
 ### Classify New Items
 Each newly created item must be classified with new ID and order position it within the report groups in the following tables:
 
@@ -31,14 +35,16 @@ Each newly created item must be classified with new ID and order position it wit
 - [analysis].[MapAssetPortfolioClassificationToAssetReportIdGroup]
 
 ![image](https://github.com/user-attachments/assets/12e4b173-e530-4a93-98fc-92225a890954)
+
 (new list items with new created unique IDs 25 and 26)
 
 2. Create a record specifying the order (Default Position) for each list item.
 
 - [analysis].[MapAssetPortfolioClassificationToAssetReportOrderGroup]
 
-![image](https://github.com/user-attachments/assets/4cc1bb73-9d81-4f7b-a887-3c197527e681)
-(new list items with custom order position 25 and 26)
+![image](https://github.com/user-attachments/assets/12e4b173-e530-4a93-98fc-92225a890954)
+
+(new list items with custom order position 25 and 26, in this case is the same as ID but may  vary)
 
 3. Provide Translations
 
@@ -48,12 +54,14 @@ After classification, translations must be added to ensure they display correctl
 - ObjectName → "ResolveAssetTypeGroupName"
 - ReportTypeName → Since this column does not allow NULL values, an empty string should be used.
 
-<h2>Important Notes</h2>
-<ul>
-<li>If translations are not provided, the items will appear as <strong><code inline="">#NT</code> (not translated)</strong> in reports.</li>
-<li>Ensure that all newly created classification items have corresponding translation records.</li>
-<li>Follow the correct order for classification and translation to maintain consistency in reports.</li>
-</ul>
-<p>By following these steps, Falcon's reporting system will properly recognize and display custom classifications. 🚀</p></body></html><!--EndFragment-->
-</body>
-</html>
+![image](https://github.com/user-attachments/assets/769a35b6-030c-4106-b36d-cc9cfa397f0b)
+
+(don't forget to add translations to the new custom list items)
+
+### Important Notes
+
+- If translations are not provided, the items will appear as **#NT</code> (not translated)** in reports.
+- Ensure that all newly created classification items have corresponding translation records.
+- Follow the correct order for classification and translation to maintain consistency in reports.
+
+By following these steps, Falcon's reporting system will properly recognize and display custom classifications. 🚀
