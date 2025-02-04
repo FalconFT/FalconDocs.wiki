@@ -1,16 +1,16 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1>Custom Classifications for Reports in Falcon</h1>
-<p>When creating <strong>custom classifications</strong> for reports such as <strong>Portfolio Composition, Performance Attribution</strong>, etc., Falcon allows us to extend the <strong>system custom list 39 (Asset Portfolios Classification)</strong>. This classification corresponds to the table <strong><code inline="">[list].[ListItemNames]</code></strong> and can be queried using the following SQL statement:</p>
-<pre><code class="language-sql">SELECT TOP (1000) [ListItemNameId]
-      ,[ListNameId]
-      ,[Name]
-      ,[Description]
-      ,[Priority]
-      ,[MultiselectBitValue]
-  FROM [Falcon].[list].[ListItemNames]
-  WHERE [ListNameId] = 39
-</code></pre>
+## Custom Classifications for Reports in Falcon
+
+When creating <strong>custom classifications</strong> for reports such as <strong>Portfolio Composition, Performance Attribution</strong>, etc., Falcon allows us to extend the <strong>system custom list 39 (Asset Portfolios Classification)</strong>. This classification corresponds to the table <strong><code inline="">[list].[ListItemNames]</code></strong> and can be queried using the following SQL statement:</p>
+
+`SELECT TOP (1000) [ListItemNameId]`
+      `,[ListNameId]`
+      `,[Name]`
+      `,[Description]`
+      `,[Priority]`
+      `,[MultiselectBitValue]`
+  `FROM [Falcon].[list].[ListItemNames]`
+  `WHERE [ListNameId] = 39`
+
 <h2>System Classification Overview</h2>
 
 ListNameId | ListTypeId | Name | Description | IsSystem
