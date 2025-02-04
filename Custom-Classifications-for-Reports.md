@@ -1,6 +1,7 @@
 ## Custom Asset Classifications for Reports Overview
 
-When creating <strong>custom classifications</strong> for reports such as <strong>Portfolio Composition, Performance Attribution</strong>, etc., Falcon allows us to extend the **system custom list 39 (Asset Portfolios Classification)**. 
+When creating custom classifications for reports such as Portfolio Composition, Performance Attribution Falcon allows us to extend the **system custom list 39 (Asset Portfolios Classification)** with new classifications, and these can vary for each client.
+
 This classification corresponds to the table **[list].[ListItemNames]**:
 
 ```sql
@@ -11,7 +12,7 @@ SELECT TOP (1000) [ListItemNameId]`
     ,[Priority]`
     ,[MultiselectBitValue]`
 FROM [Falcon].[list].[ListItemNames]`
-WHERE [ListNameId] = 39`
+WHERE [ListNameId] = 39` --Asset Portfolios Classification List
 ```
 
 ![image](https://github.com/user-attachments/assets/c2a0a7c5-44f1-48ce-841c-eab5cb9062a9)
