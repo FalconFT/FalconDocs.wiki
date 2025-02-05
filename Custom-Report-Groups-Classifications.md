@@ -72,7 +72,7 @@ By following these steps, Falcon's reporting system will properly recognize and 
 If there is any item in a report that cannot be translated it can be debuged using Visual Studio.
 
 1. Go to project 'Falcon.Client.Analysis.Core' and open LocalizationServiceDatabase in folder Services.
-2. Search for the TranslateItem mothod
+2. Search for the 'TranslateItem' method
 
 ```csharp
 private string TranslateItem(
@@ -105,7 +105,7 @@ private string TranslateItem(
 }
 ```
 
-3. Put a breakpoint in both NOT_FOUND
+3. Put a breakpoint in both NOT_FOUND lines
 4. Execute Falcon, show the report and wait for hitting the breakpoint
 
 Useful information will be provided in the method parameters 😃 
