@@ -1,8 +1,8 @@
 ## How to check parameters applied to a report or a pack
 
-Parameters report bar is created at runtime from the table '[Falcon].[analysis].[AnalysisCustomBarsParametersDefinition]'. This table contains the parameter definition from each report (filter by TreeItemId).
+The Parameters report bar is dynamically generated at runtime using data from the table '[Falcon].[analysis].[AnalysisCustomBarsParametersDefinition]'. This table stores the parameter definitions for each report, filtered by the corresponding TreeItemId.
 
-Sometimes, if the report is a pack (a group of reports) the table may contain no rows associated to the TreeItemId. In this case, all parameters from all the reports of the group will be used.
+In certain cases, if the report is part of a pack (a collection of reports), the table may not contain any rows associated with the specific TreeItemId. When this happens, parameters from all the reports within the group will be applied.
 
 ![image](https://github.com/user-attachments/assets/732a9b3f-6dfb-4010-ac85-276e47884cb3)
 
