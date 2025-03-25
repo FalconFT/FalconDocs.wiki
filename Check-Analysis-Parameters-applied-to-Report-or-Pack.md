@@ -8,17 +8,17 @@ Sometimes, if the report is a pack (a group of reports) the table may contain no
 
 ### Database
 
-**Tree Items Table**
-Contains the reports and packs showed in the 'analysis items' tree
-[Falcon].[analysis].[AnalysisTreeItems]
+* **Tree Items Table**
+* Contains the reports and packs showed in the 'analysis items' tree
+* [Falcon].[analysis].[AnalysisTreeItems]
 
-**Parameters Table**
-Contains the parameters defined and tthe control type for each report tree item
-[Falcon].[analysis].[AnalysisCustomBarsParametersDefinition]
+* **Parameters Table**
+* Contains the parameters defined and tthe control type for each report tree item
+* [Falcon].[analysis].[AnalysisCustomBarsParametersDefinition]
 
-**Report Groups Table**
-Contains the reports contained in each report pack.
-[Falcon].[analysis].[AnalysisReportGroupsTreeItems]
+* **Report Groups Table**
+* Contains the reports contained in each report pack.
+* [Falcon].[analysis].[AnalysisReportGroupsTreeItems]
 
 ### Code in Solution
 
