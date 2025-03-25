@@ -25,15 +25,13 @@ Sometimes, if the report is a pack (a group of reports) the table may contain no
 The method that build the parameter bar is located in:
 
 Project
-`Falcon.Client.Analysis`
+* `Falcon.Client.Analysis`
 
 Namespace
-`Falcon.Client.Analysis.Core.Modules`
+* `Falcon.Client.Analysis.Core.Modules`
 
 Class
-`AnalysisViewerBaseUserControl`
+* `AnalysisViewerBaseUserControl`
 
 Method
-`public async Task LoadTreeItemParametersControl(Model.DTO.Analysis.TreeItemDTO currentTreeItem)`
-
-In this method a repository retrieves the rows from the database and build the controls in the parameter bar.
+* `public async Task LoadTreeItemParametersControl(Model.DTO.Analysis.TreeItemDTO currentTreeItem)`
