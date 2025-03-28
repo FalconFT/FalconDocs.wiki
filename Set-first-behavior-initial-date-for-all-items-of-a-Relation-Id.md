@@ -3,7 +3,7 @@
 When importing assets from AndBank we've to set the initial date to 01/01/2024 for all the first periods of behavior values.
 This script updates all initial dates for the firsts periods of a Relation ID to a specific value of Initial Date:
 
-´´´sql
+```
 DECLARE @InitialDate DATETIME = '20240101'
 DECLARE @BehaviorRelationId INT = 421
 
@@ -37,4 +37,4 @@ WHERE BehaviorValueId IN
 SELECT T.BehaviorValueId FROM CTE_FIRST_BV T 
 WHERE T.Num = 1 AND T.InitialDate <> @InitialDate
 )
-´´´
+```
