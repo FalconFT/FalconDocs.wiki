@@ -11,8 +11,10 @@ The database object should accept parameters from the FALCON application, such a
 
 - One or more dates (e.g., value date, start and end date)  
 - A boolean flag indicating whether the user selected operation date or value date  
-- An integer representing the user level (typically `1` or `3`)  
-- A table-type parameter (`system.IDS_LIST_TYPE`) containing a list of selected IDs and their types (e.g., portfolio = 3, asset = 5)  
+- An integer representing the user level (typically `1` for completed or `3` for pending)  
+- A table-type parameter (`system.IDS_LIST_TYPE`) containing a list of selected IDs and their types:
+
+(e.g., portfolio = 3, asset = 5)  
 
 Example Stored Procedure:  
 
