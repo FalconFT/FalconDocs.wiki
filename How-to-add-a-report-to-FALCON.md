@@ -46,7 +46,7 @@ Once the database objects are created and tested, we define **DTO classes** to m
 
 ![SolutionExplorerModelDTOProject](https://github.com/FalconFT/FalconDocs/assets/6582934/4bd2a813-c5a2-4dc2-8509-af900f71ccb8)
 
-A DTO typically contains **only properties** and no complex logic:  
+A DTO it's just a class that typically contains **only properties** and no complex logic:  
 
 ```csharp
 public class PortfolioStructureReportDTO : PortfolioBaseHeaderReportDTO
@@ -148,7 +148,7 @@ This method calls the stored procedure asynchronously, maps the result to DTOs, 
 
 ## 4) Services  
 
-Each report has an associated **Service** class that orchestrates data retrieval.  
+Simple reports do not use services, they only need to use the previous repository, but in advanced cases reports can have an associated **Service** class that orchestrates data retrieval.  
 
 - It calls one or more repositories.  
 - Defines the **ServiceParameters** class with report input parameters.  
