@@ -260,6 +260,8 @@ Before testing, the report must be published so it can be accessed from within t
 Falcon.Client.Analysis.Modules.Reports.Portfolio.PortfolioStructureReport
 ```
 
+---
+
 ## 8) Report Custom Translations 
 
 _(Content pending — how the report UI is localized.)_
