@@ -4,7 +4,7 @@
 
 When attempting to open DevExpress XtraReport files (e.g., `Cover2.cs`, `Cover.cs`, `BackCover.cs`, `CoverTax.cs`, `NoteReport.cs`) in the Visual Studio designer, the following error was displayed:
 
-<img width="1176" height="277" alt="Screenshot 2025-11-19 100432" src="https://github.com/user-attachments/assets/8fb48fdb-8373-4b89-9d6f-d0e3956ad3d0" />
+<img alt="Screenshot 2025-11-19 100432" src="https://github.com/user-attachments/assets/8fb48fdb-8373-4b89-9d6f-d0e3956ad3d0" />
 
 **Error Message:**
 > "To prevent possible data loss before loading the designer, the following errors must be resolved:
